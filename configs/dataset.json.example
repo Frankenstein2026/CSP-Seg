@@ -1,0 +1,29 @@
+{
+  "name": "CSP-Seg dataset",
+  "description": "Four-channel histopathology segmentation with a CTU prior",
+  "tensorImageSize": "2D",
+  "reference": "",
+  "licence": "",
+  "release": "1.0",
+  "modality": {
+    "0": "B",
+    "1": "G",
+    "2": "R",
+    "3": "CTU"
+  },
+  "labels": {
+    "0": "Background",
+    "1": "Cortex",
+    "2": "Medulla",
+    "3": "Glomeruli",
+    "4": "Tubular Atrophy / Interstitial Fibrosis",
+    "5": "Interstitial Inflammatory Cell Aggregation",
+    "6": "Medium-Small Sized Arteries",
+    "7": "Arterioles",
+    "8": "Veins"
+  },
+  "numTraining": 0,
+  "numTest": 0,
+  "training": [],
+  "test": []
+}

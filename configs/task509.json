@@ -1,0 +1,23 @@
+{
+  "task": 509,
+  "model": "CSP-Seg",
+  "num_input_channels": 4,
+  "num_classes": 9,
+  "channel_order": ["B", "G", "R", "CTU"],
+  "patch_size": [512, 512],
+  "batch_size": 4,
+  "epochs": 400,
+  "optimizer": "SGD",
+  "loss": "Soft Dice + Cross Entropy",
+  "lr_schedule": "poly",
+  "initial_lr": 0.0005,
+  "weight_decay": 0.00003,
+  "momentum": 0.99,
+  "nesterov": true,
+  "fold": 1,
+  "seed": 12345,
+  "plans_identifier": "nnUNet_UNI",
+  "precision": "FP32",
+  "test_time_augmentation": false,
+  "postprocessing": false
+}

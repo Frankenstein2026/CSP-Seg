@@ -1,0 +1,12 @@
+CSP-Seg
+Copyright (c) 2026 CSP-Seg Authors
+
+This distribution includes a modified copy of nnU-Net v1.7.0:
+https://github.com/MIC-DKFZ/nnUNet
+
+nnU-Net is Copyright 2020 Division of Medical Image Computing, German Cancer
+Research Center (DKFZ), Heidelberg, Germany, and is licensed under the Apache
+License, Version 2.0. Its original copyright and license headers are retained.
+
+The CSP-Seg-specific source code outside the nnunet package is licensed under
+the MIT License in the repository root.
